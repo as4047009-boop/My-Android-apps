@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vynora</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafafa;font-family:Arial,sans-serif;color:#111}
+.app{max-width:480px;margin:auto;background:#fff;min-height:100vh;border-left:1px solid #eee;border-right:1px solid #eee}
+header{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid #eee;position:sticky;top:0;background:#fff;z-index:2}
+.logo{font-size:24px;font-weight:800}.icons{font-size:24px;display:flex;gap:18px}
+.stories{display:flex;gap:14px;overflow:auto;padding:12px 12px;border-bottom:1px solid #eee}
+.story{min-width:64px;text-align:center;font-size:12px}.avatar{width:58px;height:58px;border-radius:50%;margin:auto;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);padding:3px}.avatar span{display:block;background:#ddd;border:3px solid white;width:100%;height:100%;border-radius:50%}.story:first-child .avatar span{background:#222}
+.post{border-bottom:1px solid #ddd}.posthead{display:flex;align-items:center;gap:10px;padding:10px 12px;font-weight:bold}.mini{width:34px;height:34px;border-radius:50%;background:#222}.photo{height:420px;background:linear-gradient(135deg,#252525,#777);display:flex;align-items:center;justify-content:center;color:white;font-size:34px;font-weight:bold}.actions{padding:10px 12px;font-size:25px;display:flex;gap:15px}.caption{padding:0 12px 14px;font-size:14px}.bottom{position:sticky;bottom:0;height:60px;background:#fff;border-top:1px solid #ddd;display:flex;justify-content:space-around;align-items:center;font-size:25px}
+button{border:0;background:none;font-size:24px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="app">
+<header><div class="logo">Vynora</div><div class="icons">♡ ✉</div></header>
+
+<div class="stories">
+<div class="story"><div class="avatar"><span></span></div>You</div>
+<div class="story"><div class="avatar"><span></span></div>Rahul</div>
+<div class="story"><div class="avatar"><span></span></div>Aman</div>
+<div class="story"><div class="avatar"><span></span></div>Neha</div>
+<div class="story"><div class="avatar"><span></span></div>Priya</div>
+</div>
+
+<div class="post">
+<div class="posthead"><div class="mini"></div>Sagar <span style="margin-left:auto">•••</span></div>
+<div class="photo">YOUR PHOTO</div>
+<div class="actions"><button onclick="like(this)">♡</button><button>💬</button><button>➤</button><span style="margin-left:auto">🔖</span></div>
+<div class="caption"><b>Vynora User</b>  Welcome to my new social app! 🚀<br>यह हमारा पहला Home Page है।</div>
+</div>
+
+<div class="bottom">
+<button>⌂</button><button>⌕</button><button>＋</button><button>▶</button><button>●</button>
+</div>
+</div>
+<script>
+function like(b){b.textContent=b.textContent==="♡"?"♥":"♡";b.style.color=b.textContent==="♥"?"red":"black";}
+</script>
+</body>
+</html>
